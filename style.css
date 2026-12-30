@@ -1,0 +1,82 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fff8e9;color:#27483e;font:600 17px 'Trebuchet MS',sans-serif}
+main{width:min(1100px,96%);margin:auto;padding:2vh 0}
+header,h1,button,.money,.controls,#stable,#foods>div{display:flex;align-items:center;gap:12px}
+header{margin-bottom:16px}
+h1,h2{margin:0;font-family:Georgia,serif}
+h1{font-size:clamp(25px,4vw,44px);letter-spacing:-1.5px;font-style:italic;gap:5px}
+svg{width:1.2em;height:1.2em}
+button,.money,#score,#hint{border-radius:18px;font:inherit;padding:11px 20px}
+button{cursor:pointer;background:#fffefa;color:inherit;border:2px solid #e2d7be;box-shadow:0 4px #e2d7be;justify-content:center;touch-action:none;user-select:none}
+button:hover{filter:brightness(.96)}
+button:active,button.pressed{transform:translateY(3px);box-shadow:none}
+button:disabled{opacity:.5;cursor:not-allowed}
+#shop,#foods button{background:#287963;border-color:#287963;color:white;box-shadow:0 4px #195342}
+.money{margin-left:auto;background:#ffe6a3;font-size:23px;gap:8px;padding:6px 19px}
+.money img{height:35px}
+#field{position:relative;aspect-ratio:1100/510;overflow:hidden;border-radius:26px;background:url(farm.svg) center/cover;box-shadow:0 5px #d6d7aa;container-type:inline-size;user-select:none}
+#field *{position:absolute;pointer-events:none}
+#course{inset:0}
+#score,#hint{top:4%;background:#fffdf1ee;font-size:clamp(12px,1.8cqw,21px);z-index:10;padding:.5em 1em}
+#score{left:2%}
+#score b{position:static}
+#hint{left:50%;transform:translateX(-50%);white-space:nowrap;background:#25493f;color:white}
+#player,.gate{width:0;height:0}
+#horse{width:12cqw;height:9cqw;object-fit:contain;object-position:bottom;bottom:0;left:-6cqw;filter:drop-shadow(0 3px 1px #55382a30)}
+#shadow,.gate:before{content:"";position:absolute;bottom:-.7cqw;background:#663b2038;width:10cqw;left:-5cqw;height:1.7cqw;border-radius:100%}
+.gate:before{width:7cqw;left:-3.5cqw}
+.post{width:1.35cqw;height:7.2cqw;bottom:0;background:#fff9e7;border:.19cqw solid #754737;border-radius:.5cqw .5cqw .2cqw .2cqw;left:-3cqw}
+.post+.post{left:1.65cqw}
+.rail{bottom:4.4cqw;left:-3.55cqw;width:7.1cqw;height:1.3cqw;background:repeating-linear-gradient(110deg,#ef634c 0 1.4cqw,#fff9df 1.4cqw 2.8cqw);border:.18cqw solid #754737;border-radius:.4cqw}
+.rail+.rail{bottom:1.7cqw}
+.zone{width:8.18cqw;left:-13.64cqw;height:4cqw;bottom:-2cqw;border-radius:1.5cqw;border:.25cqw dashed #d49528;background:#ffe259a8;color:#93571c;font:bold 3cqw/3.4cqw sans-serif;text-align:center}
+.controls{margin:22px 0;gap:1vw}
+.controls button{flex:1;white-space:nowrap;font-size:26px;padding:10px 4px;gap:8px}
+.controls span{font-size:17px}
+button[data-action=jump]{background:#f57c56;border-color:#f57c56;color:#321f17;box-shadow:0 4px #bb5435;flex:1.4}
+kbd{font-size:13px;border:1px solid #763e3090;border-radius:6px;padding:4px}
+#stable{display:grid;grid-template-columns:repeat(6,1fr);gap:0;padding:9px 5px 0;border:3px solid #75442c;border-radius:16px;overflow:hidden;background:linear-gradient(#e7a45f 5px,#98532e 5px 9px,#b87543 9px);box-shadow:0 4px #e2d7be}
+#stable:after{content:"";grid-column:1/-1;height:clamp(24px,4vw,44px);margin:0 -5px;border-top:5px solid #885030;box-shadow:inset 0 5px #713f2526;background:repeating-linear-gradient(105deg,transparent 0 53px,#bd925d 54px 56px),linear-gradient(#ebc78b,#ffdc9f)}
+#stable button{position:relative;min-width:0;padding:5px 0 0;flex-direction:column;gap:0;border:solid #89502f;border-width:0 3px;border-radius:0;box-shadow:inset 0 5px 10px #42221666;background:repeating-linear-gradient(90deg,#995b3a 0 21px,#854c32 21px 23px);touch-action:manipulation}
+#stable button:disabled{opacity:1}
+#stable button>img{height:clamp(52px,8vw,86px);width:70%;align-self:flex-start;object-fit:contain;object-position:right bottom;filter:drop-shadow(0 2px 1px #40271888)}
+#stable .name{width:100%;padding:5px 0;color:#fff9dc;font-size:clamp(10px,1.9vw,16px);text-shadow:0 1px 2px #512710;background:repeating-linear-gradient(90deg,#b66937 0 16px,#a45b30 16px 18px);border-top:5px solid #efb16d;border-bottom:3px solid #e19753}
+#stable .price,#stable .current{position:absolute;top:4px;left:4px;display:flex;align-items:center;gap:2px;border-radius:14px;padding:2px 6px;background:#ffe8a8;box-shadow:0 2px #51271066;font-size:clamp(11px,1.7vw,16px)}
+#stable .price img{height:1.3em}
+.choosing #field,.choosing .controls,.choosing #shop,.choosing #stable~p,.choosing #stable .current{display:none}
+.choosing #energy{font-size:clamp(18px,3vw,26px);margin:8vh auto 4vh}
+#stable .trough{position:absolute;right:2%;top:calc(5px + clamp(52px,8vw,86px));transform:translateY(-100%);width:27%;height:clamp(12px,2vw,22px);border:2px solid #613821;border-radius:3px 3px 9px 9px;background:linear-gradient(#ffcb81 25%,#824422 26% 40%,#d88a4c 41%);box-shadow:0 2px 2px #42221666}
+#stable .trough:before{content:"";position:absolute;bottom:100%;left:0;width:100%;height:clamp(8px,1.2vw,14px);background:repeating-linear-gradient(70deg,#ebb336 0 3px,#ffe684 3px 6px,#d69926 6px 8px);clip-path:polygon(0 100%,0 22%,15% 48%,11% 0,33% 45%,41% 5%,52% 34%,65% 0,70% 40%,90% 7%,86% 53%,100% 20%,100% 100%)}
+#stable .current{background:#22614c;color:white}
+#stable button[aria-pressed=true]{background:#94c985;box-shadow:inset 0 0 0 3px #ffe490}
+#stable button[aria-pressed=true] .price,#stable button[aria-pressed=false] .current{display:none}
+p{text-align:center;font-size:15px;line-height:1.5}
+footer{text-align:center;margin:22px 0 8px;font-size:16px}
+footer strong{color:#287963;font:italic bold 20px Georgia,serif}
+dialog{border:0;border-radius:24px;color:inherit;background:#fffaee;width:min(520px,96%);padding:22px}
+dialog::backdrop{background:#17373180}
+#foods>div{margin:12px 0;font-size:15px}
+#foods img{width:40px;height:45px;object-fit:contain}
+#foods span{flex:1}
+#foods button{padding:9px}
+#message{min-height:1.5em}
+@media(max-width:800px){
+  header{gap:6px}
+  button,.money{padding:7px 10px;gap:4px;font-size:15px}
+  .money img{height:26px}
+  .controls button{flex-direction:column;font-size:22px;gap:0}
+  .controls span,#stable button{font-size:clamp(10px,2.6vw,14px)}
+  kbd{display:none}
+  #score,#hint{font-size:clamp(10px,2.4vw,15px)}
+  #hint{left:auto;right:2%;transform:none}
+  #field{border-radius:14px}
+  dialog{padding:12px}
+  #foods>div{gap:5px;font-size:13px}
+}
+@media(max-width:540px){
+  #stable{grid-template-columns:repeat(3,1fr)}
+  #stable:after{grid-row:2}
+  #stable button>img{height:64px}
+  #stable .trough{top:69px}
+  #stable .name{font-size:13px}
+}

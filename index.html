@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopytka Kaliny – skoki przez przeszkody</title>
+<link rel="stylesheet" href="style.css">
+<body class="choosing">
+<main>
+  <header>
+    <h1><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M13 9C-8 54 59 54 39 9" fill="none" stroke="#ee7956" stroke-width="13"/><path d="M11 15Q1 43 30 39Q48 35 41 14" fill="none" stroke="#fff7dd" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/></svg>Kopytka Kaliny</h1>
+    <strong class="money"><img src="img/marchew.png" alt="Marchewki:"><span class="balance">0</span></strong>
+    <button id="shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 10V21H20V10M2 9L5 3H19L22 9Q20 14 15 10Q12 14 9 10Q4 14 2 9ZM10 21V15H14V21"/></svg>Sklep</button>
+  </header>
+  <section id="field" aria-label="Tor przeszkód">
+    <div id="course"></div>
+    <div id="player"><div id="shadow"></div><img id="horse" alt=""></div>
+    <div id="score">Skoki: <b>0</b></div>
+    <div id="hint" role="status"></div>
+  </section>
+  <section class="controls" aria-label="Sterowanie">
+    <button data-action="left">← <span>Do tyłu</span></button>
+    <button data-action="right">→ <span>Przyspiesz</span></button>
+    <button data-action="up">↑ <span>Góra</span></button>
+    <button data-action="down">↓ <span>Dół</span></button>
+    <button data-action="jump">↗ <span>Skok</span><kbd>Spacja</kbd></button>
+    <button id="pause" aria-label="Prrr – pauza">Ⅱ <span>Prrr</span></button>
+  </section>
+  <p id="energy">Wybierz pierwszego konika za darmo, żeby rozpocząć galop!</p>
+  <section id="stable" aria-label="Stajnia – wybór konika"></section>
+  <p>Zmiana konika kosztuje 50 🥕. Konik biegnie sam. D / → przyspiesza, A / ← cofa, W / ↑ i S / ↓ zmieniają tor. Skocz spacją w żółtym polu, aby zdobyć <b>5 marchewek!</b></p>
+  <footer>Autorka gry: <strong>Kalina</strong></footer>
+</main>
+<dialog aria-labelledby="title">
+  <header><h2 id="title">Sklepik</h2><strong class="money"><img src="img/marchew.png" alt="Marchewki:"><span class="balance">0</span></strong><button id="close" aria-label="Zamknij">×</button></header>
+  <p>Po 10 udanych skokach nakarm konika. Winogrona podwajają długość skoku do następnego karmienia.</p>
+  <div id="foods"></div>
+  <p id="message" role="status"></p>
+</dialog>
+<script src="game.js"></script>
+</body>
+</html>

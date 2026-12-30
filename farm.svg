@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 510">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8bd6ed"/><stop offset="1" stop-color="#effadc"/></linearGradient>
+  <linearGradient id="sand" x2="0" y2="1"><stop stop-color="#f0c584"/><stop offset="1" stop-color="#ffdfa0"/></linearGradient>
+  <g id="cloud" fill="#fffdf4"><path d="M0 30Q1 11 24 14C32-14 78-12 81 13Q101 6 106 23Q129 21 130 34H0Z"/></g>
+  <g id="tree">
+   <path stroke="#805537" stroke-width="10" d="M0 0V-56"/>
+   <path fill="#438762" d="M-5-114C-23-116-52-32-20-25Q-4-16 18-25C53-31 20-117-5-114"/>
+   <path fill="#76ae55" d="M-7-114C-28-109-47-33-18-35C15-33 24-108-7-114"/>
+   <path stroke="#a4ce60" stroke-width="7" stroke-linecap="round" d="M-11-95L-19-73"/>
+  </g>
+  <pattern id="fence" width="78" height="48" patternUnits="userSpaceOnUse" y="168">
+   <path stroke="#ab764b" stroke-width="10" d="M0 15H78M0 34H78"/><path stroke="#ffe6b7" stroke-width="8" d="M0 13H78M0 32H78"/>
+   <path fill="#fff1ce" stroke="#bb895e" stroke-width="2" d="M10 48V7L17 1L24 7V48"/>
+  </pattern>
+  <pattern id="dots" width="172" height="81" patternUnits="userSpaceOnUse">
+   <path stroke="#c8874c" opacity=".26" stroke-width="4" stroke-linecap="round" d="M10 25h6m39 46h12m71-52h2m-33 28h6m-87-18h1"/>
+   <path stroke="#fff6cd" opacity=".65" stroke-width="3" stroke-linecap="round" d="M35 55h11m101 17h15M75 14h5"/>
+  </pattern>
+  <pattern id="grass" width="100" height="26" patternUnits="userSpaceOnUse" y="484">
+   <path fill="#579146" d="M4 19L1 7L9 14L15 4L13 20M61 21L55 12L65 16L70 8L69 21"/>
+   <circle cx="36" cy="11" r="6" fill="white"/><circle cx="36" cy="11" r="3" fill="#ffbc38"/><circle cx="84" cy="19" r="4" fill="#ffdc55"/>
+  </pattern>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H1100V210H0Z"/>
+ <circle cx="944" cy="65" r="49" fill="#fff7bf" opacity=".6"/><circle cx="944" cy="65" r="37" fill="#ffde72"/>
+ <use href="#cloud" x="183" y="39"/><use href="#cloud" transform="translate(700 54) scale(.75)"/><use href="#cloud" x="971" y="69"/>
+ <path fill="#96c988" d="M0 130Q120 43 350 145Q470 50 708 148Q980 50 1100 134V210H0"/>
+ <path fill="#bddb6a" d="M0 167Q221 91 505 168Q808 75 1100 178V225H0"/>
+ <path fill="#88be54" d="M0 150Q258 206 526 152Q789 104 1100 170V510H0"/>
+ <use href="#tree" transform="translate(40 197) scale(1.2)"/><use href="#tree" x="100" y="191"/>
+ <use href="#tree" transform="translate(342 180) scale(.7)"/><use href="#tree" x="806" y="182"/>
+ <g transform="translate(829 84)">
+  <path fill="#cb5640" d="M0 53L49 0H130L171 53V105H0Z"/>
+  <path fill="#703d39" d="M110 58H151V105H110Z"/>
+  <path fill="#426474" d="M49 0H137L178 56H94Z"/>
+  <path fill="#a74338" stroke="#fff0ce" stroke-width="5" d="M22 105V58H72V105M22 58L72 105M72 58L22 105"/>
+  <path fill="none" stroke="#fff0ce" stroke-width="6" d="M-6 57L47 0L97 57H177"/>
+  <circle fill="#624638" stroke="#ffebc4" stroke-width="4" cx="47" cy="34" r="10"/>
+ </g>
+ <use href="#tree" x="1020" y="189"/><use href="#tree" transform="translate(1080 199) scale(1.3)"/>
+ <path fill="url(#fence)" d="M0 168H1100V216H0Z"/>
+ <path fill="url(#sand)" d="M0 224H1100V484H0Z"/>
+ <path fill="url(#dots)" d="M0 224H1100V484H0Z"/>
+ <path stroke="#fff2c0" stroke-width="4" stroke-dasharray="20 14" d="M0 305H1100M0 395H1100"/>
+ <path fill="url(#grass)" d="M0 484H1100V510H0Z"/>
+</svg>
